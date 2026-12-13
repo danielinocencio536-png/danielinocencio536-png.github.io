@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel | Data & AI Engineer</title>
+  <meta name="description" content="Daniel, Junior Data & AI Engineer. Building data pipelines and AI-powered solutions." />
+  <script>
+    // apply saved theme/language before paint (avoids a flash of the wrong theme)
+    (function () {
+      var t = localStorage.getItem("theme") ||
+        (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.dataset.theme = t;
+      document.documentElement.lang = localStorage.getItem("lang") === "pt" ? "pt-BR" : "en";
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="#top" class="logo">daniel<span>.data</span></a>
+    <div class="nav-right">
+      <ul>
+        <li><a href="#extract" data-i18n="nav.about">about</a></li>
+        <li><a href="#transform" data-i18n="nav.skills">skills</a></li>
+        <li><a href="#load" data-i18n="nav.projects">projects</a></li>
+        <li><a href="#serve" data-i18n="nav.contact">contact</a></li>
+      </ul>
+      <div class="toggles">
+        <button id="lang-toggle" class="toggle mono" type="button" aria-label="Mudar para português">
+          <span data-lang="en">EN</span><span data-lang="pt">PT</span>
+        </button>
+        <button id="theme-toggle" class="toggle icon" type="button" aria-label="Switch to light mode">
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="top" class="hero">
+    <canvas id="grid" class="hero-bg" aria-hidden="true"></canvas>
+    <div class="hero-content">
+      <p class="mono tag">&gt; SELECT * FROM engineers WHERE name = 'Daniel';</p>
+      <h1 data-i18n="hero.title">Hi, I'm Daniel.</h1>
+      <h2 data-i18n="hero.role">Junior <span class="accent">Data &amp; AI</span> Engineer</h2>
+      <p class="lead" data-i18n="hero.lead">I turn messy, raw data into reliable pipelines and intelligent products.</p>
+      <div class="cta">
+        <a href="#load" class="btn" data-i18n="hero.work">See my work</a>
+        <a href="#serve" class="btn ghost" data-i18n="hero.contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="term mono" aria-hidden="true">
+      <div class="term-bar"><i></i><i></i><i></i><span>~/pipelines</span></div>
+      <div id="term-body"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01 EXTRACT / ABOUT -->
+    <section id="extract" class="stage reveal">
+      <div class="stage-head">
+        <span class="mono step">01 · extract()</span>
+        <h3 data-i18n="about.title">About me</h3>
+      </div>
+      <div class="about">
+        <div class="about-text">
+        <p data-i18n="about.p1">
+          I'm a Junior Data &amp; AI Engineer from Brazil 🇧🇷 who enjoys the full journey of data:
+          collecting it, cleaning it, moving it, and finally putting it to work with machine learning and AI.
+        </p>
+        <p data-i18n="about.p2">
+          I care about building things that are <strong>simple, reliable and useful</strong>: pipelines that don't break
+          at 3 a.m., datasets people can trust, and AI features that solve real problems.
+          I'm always learning and looking for opportunities to grow with great teams.
+        </p>
+        <pre class="code mono"><code data-i18n="about.code"></code></pre>
+        </div>
+        <figure class="brain">
+          <canvas id="neural" data-i18n-aria="about.canvas" aria-label="Animated neural network"></canvas>
+          <figcaption class="mono" data-i18n="about.caption">hover the neurons · click to fire signals</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 02 TRANSFORM / SKILLS -->
+    <section id="transform" class="stage reveal">
+      <div class="stage-head">
+        <span class="mono step">02 · transform()</span>
+        <h3 data-i18n="skills.title">Toolbox</h3>
+      </div>
+      <div class="skills">
+        <div class="skill-card">
+          <h4 data-i18n="skills.de">Data Engineering</h4>
+          <ul class="chips">
+            <li>Python</li><li>SQL</li><li>Apache Spark</li><li>Airflow</li><li>dbt</li><li>ETL / ELT</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h4 data-i18n="skills.ai">AI &amp; Machine Learning</h4>
+          <ul class="chips">
+            <li>Pandas</li><li>Scikit-learn</li><li>LLMs</li><li>RAG</li><li>LangChain</li><li>Prompt Engineering</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h4 data-i18n="skills.cloud">Cloud &amp; Tools</h4>
+          <ul class="chips">
+            <li>AWS</li><li>Docker</li><li>Git</li><li>PostgreSQL</li><li>Linux</li><li>Power BI</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 LOAD / PROJECTS -->
+    <section id="load" class="stage reveal">
+      <div class="stage-head">
+        <span class="mono step">03 · load()</span>
+        <h3 data-i18n="projects.title">Projects</h3>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <div class="project-top">
+            <span class="mono status" data-i18n="projects.status.run">● running</span>
+            <a href="https://github.com/danielinocencio536-png/hospital_triage_ai" target="_blank" rel="noopener" data-i18n-aria="projects.repo" aria-label="GitHub repo">↗</a>
+          </div>
+          <h4><a class="project-link" href="https://github.com/danielinocencio536-png/hospital_triage_ai" target="_blank" rel="noopener" data-i18n="projects.p1.title">Hospital Readmission Risk AI</a></h4>
+          <p data-i18n="projects.p1.desc">API that predicts a patient's risk of being readmitted within 30 days of discharge and explains the main factors behind each prediction with SHAP (AUC-ROC 0.79, synthetic data).</p>
+          <ul class="stack mono"><li>Python</li><li>XGBoost</li><li>SHAP</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li></ul>
+        </article>
+        <article class="project">
+          <div class="project-top">
+            <span class="mono status" data-i18n="projects.status.run">● running</span>
+            <a href="https://github.com/danielinocencio536-png/telemetria-preditiva" target="_blank" rel="noopener" data-i18n-aria="projects.repo" aria-label="GitHub repo">↗</a>
+          </div>
+          <h4><a class="project-link" href="https://github.com/danielinocencio536-png/telemetria-preditiva" target="_blank" rel="noopener" data-i18n="projects.p2.title">Predictive Maintenance Telemetry</a></h4>
+          <p data-i18n="projects.p2.desc">Industrial telemetry pipeline: an XGBoost model estimates the failure risk of turbines and boilers and, above 80% risk, an LLM writes a structured technical diagnosis.</p>
+          <ul class="stack mono"><li>Python</li><li>XGBoost</li><li>FastAPI</li><li>Claude API</li><li>Docker</li></ul>
+        </article>
+        <article class="project">
+          <div class="project-top">
+            <span class="mono status dev" data-i18n="projects.status.dev">● in development</span>
+            <a href="https://github.com/danielinocencio536-png/leitor_de_provas_com_ia" target="_blank" rel="noopener" data-i18n-aria="projects.repo" aria-label="GitHub repo">↗</a>
+          </div>
+          <h4><a class="project-link" href="https://github.com/danielinocencio536-png/leitor_de_provas_com_ia" target="_blank" rel="noopener" data-i18n="projects.p3.title">AI Exam Reader</a></h4>
+          <p data-i18n="projects.p3.desc">Streamlit app that reads photos of graded math exams, classifies each mistake with an LLM and shows the class's learning-gap map to public school teachers.</p>
+          <ul class="stack mono"><li>Python</li><li>Streamlit</li><li>Claude API</li><li>Pandas</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 SERVE / CONTACT -->
+    <section id="serve" class="stage reveal">
+      <div class="stage-head">
+        <span class="mono step">04 · serve()</span>
+        <h3 data-i18n="contact.title">Let's talk</h3>
+      </div>
+      <div class="contact">
+        <p class="big" data-i18n="contact.text">Have a project, an opportunity, or just want to talk data?<br/>My inbox is always open.</p>
+        <div class="terminal mono">
+          <div class="term-bar"><i></i><i></i><i></i></div>
+          <p><span class="accent">$</span> contact --daniel</p>
+          <p>→ <a href="mailto:danielinocencio536@gmail.com">email</a></p>
+          <p>→ <a href="https://www.linkedin.com/in/daniel-inoc%C3%AAncio-6067b8253" target="_blank" rel="noopener">linkedin</a></p>
+          <p>→ <a href="https://github.com/danielinocencio536-png" target="_blank" rel="noopener">github</a></p>
+          <p><span class="accent">$</span> <span class="cursor">▍</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mono">
+    <p><span data-i18n="footer.status">pipeline status:</span> <span class="accent" data-i18n="footer.ok">success ✓</span> · © <span id="year"></span> Daniel</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
